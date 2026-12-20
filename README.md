@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Yabets Urgo</h1>
+<h1 align="center">Hi 👋, I'm Yabets Negeri</h1>
 <h3 align="center">A passionate Web Developer and AI Enthusiast from Ethiopia</h3>
 
 
