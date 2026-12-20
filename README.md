@@ -6,12 +6,6 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=gravity19&theme=gruvbox&margin-w=10&margin-h=10&column=4" alt="gravity19" /></a> </p>
 
-- 🔭 I’m currently working on **Ai Powered Interactive Blogging Website**
-
-- 🌱 I’m currently learning **Vue.Js and AWS**
-
-- 💬 Ask me about **Web Development, React, Python and AI**
-
 - 📫 How to reach me **YabetsUrgo@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
